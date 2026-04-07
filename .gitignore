@@ -1,0 +1,12 @@
+node_modules
+target
+*.log
+binding.cjs
+binding.d.ts
+browser.js
+emnapi_cli_repro.wasi-browser.js
+emnapi_cli_repro.wasi.cjs
+emnapi_cli_repro.wasm32-wasi.debug.wasm
+emnapi_cli_repro.wasm32-wasi.wasm
+wasi-worker-browser.mjs
+wasi-worker.mjs

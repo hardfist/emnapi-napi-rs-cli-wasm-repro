@@ -1,0 +1,27 @@
+{
+  "name": "emnapi-napi-rs-cli-wasm-repro",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build:wasm": "npm exec -- napi build --platform --target wasm32-wasip1-threads --js binding.cjs --dts binding.d.ts --no-dts-header",
+    "repro": "node scripts/repro.mjs"
+  },
+  "devDependencies": {
+    "@emnapi/core": "1.9.2",
+    "@emnapi/runtime": "1.9.2",
+    "@napi-rs/cli": "3.6.0",
+    "@napi-rs/wasm-runtime": "1.1.2",
+    "emnapi": "1.9.2"
+  },
+  "napi": {
+    "binaryName": "emnapi_cli_repro",
+    "packageName": "emnapi-napi-rs-cli-wasm-repro",
+    "targets": [
+      "wasm32-wasip1-threads"
+    ],
+    "wasm": {
+      "initialMemory": 1024,
+      "maximumMemory": 65536
+    }
+  }
+}
